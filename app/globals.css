@@ -1,0 +1,55 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+@import "@fortawesome/fontawesome-svg-core/styles.css";
+
+:root {
+  --primary-dark: #0B1A33;
+  --primary-medium: #0F2847;
+  --primary-light: #1A3B5C;
+  --gold: #D4A843;
+  --gold-light: #E8C97A;
+  --gold-dark: #B8922E;
+  --text-white: #FFFFFF;
+  --text-light: #E8EDF5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #F0F4FA;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #E8EDF5;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-light);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
